@@ -1,0 +1,101 @@
+/* ====== General Styles ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #007bff, #00b4d8);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ====== Card Style ====== */
+.container {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+/* ====== Animations ====== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ====== Headings ====== */
+h2 {
+  margin-bottom: 20px;
+  color: #007bff;
+  font-weight: 600;
+}
+
+/* ====== Inputs ====== */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+
+/* ====== Buttons ====== */
+button {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+/* ====== Error Messages ====== */
+p {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* ====== Home Page ====== */
+.home {
+  text-align: center;
+  color: #333;
+}
+
+.home h1 {
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.logout-btn {
+  background: #ff4b5c;
+}
+
+.logout-btn:hover {
+  background: #d73843;
+}
+
